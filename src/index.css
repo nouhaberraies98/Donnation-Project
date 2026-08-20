@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* tes composants personnalisés */
+@layer components {
+  .btn-primary {
+    @apply rounded-md border-2 border-amber-400 bg-amber-400 px-4
+           py-2 text-sm text-white transition-colors duration-300
+           hover:bg-amber-500;
+  }
+
+  .btn-outline {
+    @apply rounded-md border-2 border-white px-4 py-2 text-sm text-white
+           transition-colors duration-300 hover:bg-white hover:text-black;
+  }
+  .button-square{
+  @apply w-[50px] h-[50px] p-2 border-[1px] border-slate-300
+         rounded-md bg-gray-200 dark:bg-gray-900;
+}
+
+}
